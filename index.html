@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Votre Commerce - Template Bistro Moderne">
+    <meta name="theme-color" content="#B8860B">
+    <title>Votre Commerce - Démo Template</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main" class="skip-link">Sauter au contenu principal</a>
+
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        🎨 Démo Template — Bistro Moderne
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1 class="logo">Votre Commerce</h1>
+            </div>
+
+            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#menu">La Carte</a></li>
+                <li><a href="#hours">Horaires</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-cta" aria-label="Contactez-nous">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <span>Contacter</span>
+            </a>
+        </div>
+        <div class="navbar-divider"></div>
+    </nav>
+
+    <main id="main">
+        <!-- SPLIT HERO SECTION -->
+        <section class="hero-split" id="hero">
+            <div class="hero-split-content">
+                <div class="hero-split-text">
+                    <span class="hero-badge">Bienvenue</span>
+                    <h1 class="hero-title">Votre Commerce</h1>
+                    <p class="hero-subtitle">Template Bistro Moderne — Contemporain et élégant</p>
+
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Nous contacter</a>
+                        <a href="tel:+262692XXXXXX" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            Appeler
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="trust-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <span><strong>4.5</strong>/5 — <strong>500+</strong> clients</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-split-image">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">
+                        🍽️
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLOATING STATS -->
+        <section class="floating-stats" aria-label="Statistiques">
+            <div class="stats-cards-container">
+                <div class="stat-card">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    <div>
+                        <div class="stat-value">4.5</div>
+                        <div class="stat-label">Évaluation</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <div>
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">Clients satisfaits</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <div>
+                        <div class="stat-value">Tous les jours</div>
+                        <div class="stat-label">Disponible</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <div>
+                        <div class="stat-value">La Réunion</div>
+                        <div class="stat-label">Localisation</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À PROPOS SECTION -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-staggered">
+                    <div class="about-image-wrapper">
+                        <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #8B7355 0%, #5C4033 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 64px;">
+                            🏪
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <span class="eyebrow">Notre histoire</span>
+                        <h2 class="section-title">Bienvenue</h2>
+
+                        <p>Le template Bistro Moderne offre un design contemporain et élégant, parfait pour les restaurants, bars et commerces gastronomiques. Avec ses sections dynamiques, ses menus horizontaux et son interface moderne, ce template crée une expérience utilisateur premium.</p>
+
+                        <p>Chaque élément est soigneusement conçu pour mettre en avant votre offre. La typographie raffinée, les couleurs sophistiquées et les interactions fluides font de ce template un choix idéal pour toute entreprise cherchant à projeter une image haut de gamme.</p>
+
+                        <p class="signature">— Équipe Lynopi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-horizontal" id="menu">
+            <div class="container">
+                <span class="eyebrow">À la carte</span>
+                <h2 class="section-title">Nos spécialités</h2>
+
+                <div class="menu-scroll-container">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);"></div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Entrée Premium</h3>
+                            <p>Sélection raffinée pour débuter votre repas en beauté.</p>
+                            <div class="menu-line"></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);"></div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Plat Principal</h3>
+                            <p>Les meilleurs ingrédients pour une saveur inoubliable.</p>
+                            <div class="menu-line"></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #8B6914 0%, #6B5B47 100%);"></div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Accompagnement</h3>
+                            <p>Garnitures soignées pour compléter votre sélection.</p>
+                            <div class="menu-line"></div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #DEB887 0%, #D2B48C 100%);"></div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Dessert Délicat</h3>
+                            <p>Création sucrée pour terminer en douceur.</p>
+                            <div class="menu-line"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-note">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <span>Carte susceptible d'évoluer selon les saisons</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-editorial">
+            <div class="container">
+                <div class="cta-content">
+                    <blockquote class="cta-quote">
+                        <p>Découvrez l'élégance du design moderne couplée à l'excellence de nos services. Une expérience à ne pas manquer.</p>
+                    </blockquote>
+                    <a href="#contact" class="btn btn-primary btn-large">Réserver maintenant</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- HORAIRES SECTION -->
+        <section class="hours" id="hours">
+            <div class="container">
+                <span class="eyebrow">Ouverture</span>
+                <h2 class="section-title">Nos horaires</h2>
+
+                <div class="hours-grid">
+                    <div class="hours-card">
+                        <table class="hours-table">
+                            <tbody>
+                                <tr class="hours-row" data-day="1"><td class="day-name">Lundi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 22h00</td></tr>
+                                <tr class="hours-row" data-day="2"><td class="day-name">Mardi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 22h00</td></tr>
+                                <tr class="hours-row" data-day="3"><td class="day-name">Mercredi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 22h00</td></tr>
+                                <tr class="hours-row" data-day="4"><td class="day-name">Jeudi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 22h00</td></tr>
+                                <tr class="hours-row" data-day="5"><td class="day-name">Vendredi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 23h00</td></tr>
+                                <tr class="hours-row" data-day="6"><td class="day-name">Samedi</td><td class="day-hours">11h30 - 14h00 / 18h30 - 23h00</td></tr>
+                                <tr class="hours-row" data-day="0"><td class="day-name">Dimanche</td><td class="day-hours">11h30 - 14h00 / 18h30 - 22h00</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALISATION -->
+        <section class="location">
+            <div class="maps-full">
+                <div style="width: 100%; height: 500px; background: linear-gradient(135deg, #C9A961 0%, #8B6914 100%); display: flex; align-items: center; justify-content: center; font-size: 18px; color: white;">
+                    📍 Carte Google Maps
+                </div>
+            </div>
+
+            <div class="location-card-floating">
+                <h3>Nous localiser</h3>
+                <div class="address-block">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <div>
+                        <p>123 Rue Example</p>
+                        <p>97400 Saint-Denis</p>
+                    </div>
+                </div>
+                <a href="tel:+262692XXXXXX" class="address-phone">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    +262 692 XX XX XX
+                </a>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="contact-split">
+                <div class="contact-info-panel">
+                    <h2>Contactez-nous</h2>
+                    <div class="info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <div>
+                            <p class="info-label">Téléphone</p>
+                            <a href="tel:+262692XXXXXX">+262 692 XX XX XX</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <div>
+                            <p class="info-label">Adresse</p>
+                            <p>123 Rue Example<br>97400 Saint-Denis</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <div>
+                            <p class="info-label">Email</p>
+                            <p>contact@example.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h3>Coordonnées</h3>
+                    <p style="color: #666; font-style: italic; margin: 20px 0;">Note : Le formulaire de contact a été supprimé dans cette démo. Intégrez votre propre système de contact personnalisé.</p>
+                    <div style="padding: 20px; background: #f5f5f5; border-radius: 8px; text-align: center; color: #999;">
+                        Formulaire de réservation
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Votre Commerce — 123 Rue Example, 97400 Saint-Denis</p>
+            <p><a href="tel:+262692XXXXXX">+262 692 XX XX XX</a></p>
+            <p>Démo template par <a href="https://lynopi.re" target="_blank"><strong>Lynopi</strong></a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Burger menu
+        const burger = document.getElementById('burgerMenu');
+        const navLinks = document.getElementById('navLinks');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Nav scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Today highlight
+        const today = new Date().getDay();
+        document.querySelectorAll('.hours-row').forEach(row => {
+            if (parseInt(row.getAttribute('data-day')) === today) {
+                row.classList.add('today');
+            }
+        });
+    </script>
+</body>
+</html>
